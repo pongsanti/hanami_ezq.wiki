@@ -10,3 +10,4 @@ Welcome to the hanami_ezq wiki!
 * Visit new session page, shows login form
 * User can login
 * User can logout
+ * Redirects to login page
