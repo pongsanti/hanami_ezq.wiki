@@ -1,7 +1,6 @@
 Welcome to the hanami_ezq wiki!
 
-#Features
-## Authentication
+# Authentication
 * Logged in user can access **Work Index** page
 * Non-logged in user accessing **Work Index** page result in **Log in** page
 * Non-logged in user can access **Log in** page
@@ -20,5 +19,9 @@ Welcome to the hanami_ezq wiki!
 * User can logout
  * Redirects to login page
 
+# Authenticated required area
 ## Work
 * Visit index page, shows 4 main menus
+
+## Q Info
+* Visit Q Info page, shows current Q number
