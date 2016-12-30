@@ -19,3 +19,6 @@ Welcome to the hanami_ezq wiki!
 * User can login
 * User can logout
  * Redirects to login page
+
+## Work
+* Visit index page, shows 4 main menus
