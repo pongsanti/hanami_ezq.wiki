@@ -25,3 +25,8 @@ Welcome to the hanami_ezq wiki!
 
 ## Q Info
 * Visit Q Info page, shows current Q number
+
+## Q Ticket
+* Visit Q Ticket page
+ * Shows current Q number
+ * Shows request ticket button
