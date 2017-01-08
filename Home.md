@@ -32,11 +32,10 @@ Welcome to the hanami_ezq wiki!
  * Shows request ticket button
 
 ## Q Operator
-* Visit Q Operator page
- * with logged in user
-  * Shows current Q number
-  * Shows current ticket request number
-  * Shows 'next queue' button
-  * Shows 'recall queue' button
- * with non-logged in user
-  * Shows login page
+* Visit Q Operator page - with logged in user
+ * Shows current Q number
+ * Shows current ticket request number
+ * Shows 'next queue' button
+ * Shows 'recall queue' button
+* Visit Q Operator page - with non-logged in user
+ * Shows login page
