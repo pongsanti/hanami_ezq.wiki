@@ -39,3 +39,10 @@ Welcome to the hanami_ezq wiki!
  * Shows 'recall queue' button
 * Visit Q Operator page - with non-logged in user
  * Shows login page
+
+## Configuration
+* Visit configuration page - with logged in user
+ * Shows 'reset queue number' button
+ * Shows 'reset ticket number' button
+* Visit configuration page - with non-logged in user
+ * Shows login page
