@@ -9,15 +9,11 @@ Welcome to the hanami_ezq wiki!
 * Logged in user accessing **Sign up** page result in **Work index** page
 * Logged in user can **Log out**
 
-## Users
-* Visit new user page, shows registration form
-* User can register
-
-## Sessions
-* Visit new session page, shows login form
-* User can login
-* User can logout
- * Redirects to login page
+## Home
+* Visit home page, shows login form
+* Visit home page, shows registration form
+* User can login, redirects user to **Work index** page
+* User can sign up, redirects user to **Work index** page
 
 # Authenticated required area
 ## Work
