@@ -18,7 +18,6 @@ Welcome to the hanami_ezq wiki!
 ## Home - sign up form
 * Visit home page, shows registration form
 * User can sign up, redirects user to **Work index** page
-* Shows error when logging in user is invalid
 * Shows error when email is invalid
 * Shows error when email is already taken
 * Shows error when password not matched
