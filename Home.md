@@ -9,11 +9,19 @@ Welcome to the hanami_ezq wiki!
 * Logged in user accessing **Sign up** page result in **Work index** page
 * Logged in user can **Log out**
 
-## Home
+## Home - log in form
 * Visit home page, shows login form
-* Visit home page, shows registration form
 * User can login, redirects user to **Work index** page
+* Shows error when logging not exist
+* Shows error when email is invalid
+
+## Home - sign up form
+* Visit home page, shows registration form
 * User can sign up, redirects user to **Work index** page
+* Shows error when logging in user is invalid
+* Shows error when email is invalid
+* Shows error when email is already taken
+* Shows error when password not matched
 
 # Authenticated required area
 ## Work
