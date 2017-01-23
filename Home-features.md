@@ -12,7 +12,7 @@ Welcome to the hanami_ezq wiki!
 ## Home - log in form
 * Visit home page, shows login form
 * User can login, redirects user to **Work index** page
-* Shows error when logging not exist
+* Shows error when logging in user not exist
 * Shows error when email is invalid
 
 ### with front end validations
