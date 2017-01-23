@@ -23,6 +23,9 @@ Welcome to the hanami_ezq wiki!
 * Shows error when password not matched
 * Shows error when password length is less than 8 characters
 
+### with front end validations
+* Validates if email is invalid
+
 # Authenticated required area
 ## Work
 * Visit index page, shows 4 main menus
