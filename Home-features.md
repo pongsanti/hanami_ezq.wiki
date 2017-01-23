@@ -30,3 +30,5 @@ Welcome to the hanami_ezq wiki!
 ### with front end validations
 * Validates if email is invalid
 * Validates if fields are empty
+* Validates if password length is less than 8 characters
+* Validates if email has already been taken
