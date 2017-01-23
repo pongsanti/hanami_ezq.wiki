@@ -21,6 +21,7 @@ Welcome to the hanami_ezq wiki!
 * Shows error when email is invalid
 * Shows error when email is already taken
 * Shows error when password not matched
+* Shows error when password length is less than 8 characters
 
 # Authenticated required area
 ## Work
