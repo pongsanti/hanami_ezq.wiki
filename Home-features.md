@@ -15,6 +15,10 @@ Welcome to the hanami_ezq wiki!
 * Shows error when logging not exist
 * Shows error when email is invalid
 
+### with front end validations
+* Validates if email is invalid
+* Validates if fields are empty
+
 ## Home - sign up form
 * Visit home page, shows registration form
 * User can sign up, redirects user to **Work index** page
@@ -25,3 +29,4 @@ Welcome to the hanami_ezq wiki!
 
 ### with front end validations
 * Validates if email is invalid
+* Validates if fields are empty
