@@ -23,7 +23,7 @@ Welcome to the hanami_ezq wiki!
 * Visit home page, shows registration form
 * User can sign up, redirects user to **Work index** page
 * Shows error when email is invalid
-* Shows error when email is already taken
+* Shows error when email has already been taken
 * Shows error when password not matched
 * Shows error when password length is less than 8 characters
 
